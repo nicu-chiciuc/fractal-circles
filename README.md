@@ -11,9 +11,8 @@ Each pull request from this repository gets a `pr-<number>` stage and a
 that Worker when the pull request closes. Fork pull requests get no preview.
 Production has a retain removal policy, and the workflow only destroys PR stages.
 
-Deployment needs the repository secrets `CONVEX_ACCESS_TOKEN`,
-`CLOUDFLARE_API_TOKEN`, and `CLOUDFLARE_ACCOUNT_ID`. State lives in the
-`alchemy-state-store` project of the `nicu` Convex team.
+Deployment needs the repository secrets `CLOUDFLARE_API_TOKEN` and
+`CLOUDFLARE_ACCOUNT_ID`. State lives in the Cloudflare account's state store.
 
 The manual workflow accepts `plan` to inspect a production plan and `adopt`
 for the one-time takeover of the existing Worker. Workers Builds is disabled.
